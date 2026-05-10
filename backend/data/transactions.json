@@ -1,0 +1,228 @@
+{
+  "transactions": [
+    {
+      "description": "petrol expenses",
+      "amount": 5000,
+      "category": "Travel",
+      "createdAt": "2026-05-10T05:04:40.043Z",
+      "id": 1778389480044
+    },
+    {
+      "description": "Swiggy pizza order",
+      "amount": 254,
+      "category": "Food",
+      "createdAt": "2026-05-10T03:36:22.227Z",
+      "id": 1778384182228
+    },
+    {
+      "description": "Amazon headphones",
+      "amount": 2499,
+      "category": "Shopping",
+      "createdAt": "2026-05-08T14:20:00.000Z",
+      "id": 1760000010001
+    },
+    {
+      "description": "Metro card recharge",
+      "amount": 500,
+      "category": "Travel",
+      "createdAt": "2026-05-07T09:15:00.000Z",
+      "id": 1760000010002
+    },
+    {
+      "description": "Electricity bill",
+      "amount": 1850,
+      "category": "Bills",
+      "createdAt": "2026-05-05T11:00:00.000Z",
+      "id": 1760000010003
+    },
+    {
+      "description": "Zomato dinner with friends",
+      "amount": 890,
+      "category": "Food",
+      "createdAt": "2026-05-03T20:30:00.000Z",
+      "id": 1760000010004
+    },
+    {
+      "description": "Netflix subscription",
+      "amount": 649,
+      "category": "Entertainment",
+      "createdAt": "2026-05-01T08:00:00.000Z",
+      "id": 1760000010005
+    },
+    {
+      "description": "Uber to airport",
+      "amount": 780,
+      "category": "Travel",
+      "createdAt": "2026-04-28T06:45:00.000Z",
+      "id": 1760000010006
+    },
+    {
+      "description": "Blinkit groceries",
+      "amount": 1120,
+      "category": "Food",
+      "createdAt": "2026-04-26T17:10:00.000Z",
+      "id": 1760000010007
+    },
+    {
+      "description": "Mobile recharge Jio",
+      "amount": 719,
+      "category": "Bills",
+      "createdAt": "2026-04-25T10:00:00.000Z",
+      "id": 1760000010008
+    },
+    {
+      "description": "Movie tickets PVR",
+      "amount": 560,
+      "category": "Entertainment",
+      "createdAt": "2026-04-22T19:30:00.000Z",
+      "id": 1760000010009
+    },
+    {
+      "description": "Spotify premium",
+      "amount": 119,
+      "category": "Entertainment",
+      "createdAt": "2026-04-20T00:00:00.000Z",
+      "id": 1760000010010
+    },
+    {
+      "description": "Flat rent",
+      "amount": 18000,
+      "category": "Bills",
+      "createdAt": "2026-04-18T00:00:00.000Z",
+      "id": 1760000010011
+    },
+    {
+      "description": "Ola cab office",
+      "amount": 320,
+      "category": "Travel",
+      "createdAt": "2026-04-15T08:30:00.000Z",
+      "id": 1760000010012
+    },
+    {
+      "description": "Coffee at Starbucks",
+      "amount": 420,
+      "category": "Food",
+      "createdAt": "2026-04-12T16:00:00.000Z",
+      "id": 1760000010013
+    },
+    {
+      "description": "Flipkart kitchen items",
+      "amount": 1340,
+      "category": "Shopping",
+      "createdAt": "2026-04-10T13:25:00.000Z",
+      "id": 1760000010014
+    },
+    {
+      "description": "WiFi bill",
+      "amount": 899,
+      "category": "Bills",
+      "createdAt": "2026-04-08T12:00:00.000Z",
+      "id": 1760000010015
+    },
+    {
+      "description": "Train ticket weekend trip",
+      "amount": 1450,
+      "category": "Travel",
+      "createdAt": "2026-04-05T07:00:00.000Z",
+      "id": 1760000010016
+    },
+    {
+      "description": "Domino's weekend",
+      "amount": 599,
+      "category": "Food",
+      "createdAt": "2026-04-02T21:00:00.000Z",
+      "id": 1760000010017
+    },
+    {
+      "description": "Pharmacy medicines",
+      "amount": 340,
+      "category": "Others",
+      "createdAt": "2026-03-29T18:45:00.000Z",
+      "id": 1760000010018
+    },
+    {
+      "description": "BigBasket monthly groceries",
+      "amount": 3450,
+      "category": "Food",
+      "createdAt": "2026-03-27T11:00:00.000Z",
+      "id": 1760000010019
+    },
+    {
+      "description": "Auto fare",
+      "amount": 120,
+      "category": "Travel",
+      "createdAt": "2026-03-24T19:20:00.000Z",
+      "id": 1760000010020
+    },
+    {
+      "description": "Bookstore novel",
+      "amount": 450,
+      "category": "Shopping",
+      "createdAt": "2026-03-22T15:40:00.000Z",
+      "id": 1760000010021
+    },
+    {
+      "description": "Gym membership",
+      "amount": 1200,
+      "category": "Others",
+      "createdAt": "2026-03-20T09:00:00.000Z",
+      "id": 1760000010022
+    },
+    {
+      "description": "Water bill",
+      "amount": 420,
+      "category": "Bills",
+      "createdAt": "2026-03-18T10:30:00.000Z",
+      "id": 1760000010023
+    },
+    {
+      "description": "Uber eats late night",
+      "amount": 380,
+      "category": "Food",
+      "createdAt": "2026-03-15T23:15:00.000Z",
+      "id": 1760000010024
+    },
+    {
+      "description": "Petrol refill",
+      "amount": 2200,
+      "category": "Travel",
+      "createdAt": "2026-03-12T07:50:00.000Z",
+      "id": 1760000010025
+    },
+    {
+      "description": "Concert tickets",
+      "amount": 2800,
+      "category": "Entertainment",
+      "createdAt": "2026-03-10T12:00:00.000Z",
+      "id": 1760000010026
+    },
+    {
+      "description": "Restaurant birthday dinner",
+      "amount": 2200,
+      "category": "Food",
+      "createdAt": "2026-03-08T20:00:00.000Z",
+      "id": 1760000010027
+    },
+    {
+      "description": "Flat rent",
+      "amount": 18000,
+      "category": "Bills",
+      "createdAt": "2026-03-05T00:00:00.000Z",
+      "id": 1760000010028
+    },
+    {
+      "description": "Amazon essentials",
+      "amount": 899,
+      "category": "Shopping",
+      "createdAt": "2026-03-03T16:10:00.000Z",
+      "id": 1760000010029
+    },
+    {
+      "description": "Chai and snacks office",
+      "amount": 80,
+      "category": "Food",
+      "createdAt": "2026-03-01T11:30:00.000Z",
+      "id": 1760000010030
+    }
+  ]
+}
