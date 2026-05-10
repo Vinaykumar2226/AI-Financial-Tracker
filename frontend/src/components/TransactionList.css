@@ -1,0 +1,27 @@
+.transaction {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+}
+
+.category {
+  font-size: 12px;
+  margin: 0;
+}
+
+.amount {
+  font-weight: bold;
+}
+
+button {
+  margin-left: 5px;
+  padding: 5px 8px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.8;
+}

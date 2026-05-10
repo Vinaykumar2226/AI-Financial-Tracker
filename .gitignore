@@ -16,6 +16,10 @@ venv/
 *.egg-info/
 .eggs/
 
+# Environment (local ports, API keys)
+.env
+.env.*
+!.env.example
 
 # IDE / OS
 .idea/

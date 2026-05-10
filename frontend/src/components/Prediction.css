@@ -1,0 +1,14 @@
+.prediction {
+  text-align: center;
+  padding: 10px;
+}
+
+.prediction h1 {
+  font-size: 36px;
+  margin: 10px 0;
+}
+
+.prediction p {
+  color: #666;
+  font-size: 14px;
+}
